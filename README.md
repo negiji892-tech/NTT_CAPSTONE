@@ -1,5 +1,5 @@
 # Nand to Tetris - I (ETCCNT301) - Capstone: Make the Computer Draw a Box
-**Name:** Ankur Negi  **Roll No:** 2501010236  **K:** 36
+**Name:** Ankur Negi <br> **Roll No:** 2501010236 <br> **K:** 36
 
 | Item | Calculation | Result |
 |---|---|---|
